@@ -5,7 +5,7 @@ Aplicação de exemplo para gerenciar produtos de um mercado usando C# e Entity 
 Integrantes:
 - Rodrigo Viana  RM:551057
 - Caique Chagas  RM:551943
-- Eduardo Nistal RM:
+- Eduardo Nistal RM:94524
 
 Funcionalidades:
 - Listar produtos
@@ -14,7 +14,7 @@ Funcionalidades:
 - Remover produto
 
 Requisitos:
-- .NET 7 SDK
+- .NET 8.0
 
 Como rodar (Windows - cmd.exe):
 1. Abra o terminal na pasta do projeto.
@@ -22,4 +22,4 @@ Como rodar (Windows - cmd.exe):
 3. Rode: dotnet run
 
 O banco SQLite será criado automaticamente no arquivo market.db.
-"# C--cp5" 
+"# C#-cp5" 
