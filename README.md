@@ -3,8 +3,9 @@
 Aplicação de exemplo para gerenciar produtos de um mercado usando C# e Entity Framework Core com SQLite.
 
 Integrantes:
-- Nome do Aluno 1
-- Nome do Aluno 2
+- Rodrigo Viana  RM:551057
+- Caique Chagas  RM:551943
+- Eduardo Nistal RM:
 
 Funcionalidades:
 - Listar produtos
